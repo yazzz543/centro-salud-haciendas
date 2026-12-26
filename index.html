@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Información general del Centro de Salud Haciendas de Aguascalientes: horario y ubicación.">
+  <title>Centro de Salud Haciendas | Aguascalientes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <span class="brand-mark">✚</span>
+      <span><strong>Centro de Salud</strong><small>Haciendas de Aguascalientes</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav id="navMenu">
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#horarios">Horarios</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#galeria">Galería</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">ATENCIÓN Y BIENESTAR PARA LA COMUNIDAD</span>
+        <h1>Tu salud,<br><span>nuestra prioridad.</span></h1>
+        <p>Conoce el Centro de Salud Haciendas de Aguascalientes. Encuentra información sobre su ubicación, horario y atención.</p>
+        <a class="primary-btn" href="#servicios">Conoce las áreas <span>→</span></a>
+        <div class="hero-note"><span>♡</span> Cuidamos de ti y de tu familia</div>
+      </div>
+      <div class="hero-image-wrap">
+        <img src="assets/fachada-centro.jpg" alt="Fachada del Centro de Salud Haciendas de Aguascalientes">
+        <div class="image-label"><span>✚</span> Centro de Salud Haciendas</div>
+      </div>
+      <div class="decor doctor" aria-hidden="true">
+        <div class="doctor-head"><span class="hair"></span><span class="eye left"></span><span class="eye right"></span><span class="smile"></span></div>
+        <div class="doctor-body"><span class="coat"></span><span class="stethoscope">〰</span></div>
+        <div class="decor-cross">＋</div>
+      </div>
+      <div class="decor nurse" aria-hidden="true">
+        <div class="nurse-head"><span class="hair"></span><span class="eye left"></span><span class="eye right"></span><span class="smile"></span><span class="cap">✚</span></div>
+        <div class="nurse-body"><span class="uniform"></span><span class="heart">♡</span></div>
+      </div>
+    </section>
+
+    <section class="section services" id="servicios">
+      <div class="section-heading">
+        <span class="eyebrow">CONOCE NUESTRAS ÁREAS</span>
+        <h2>Atención para tu salud</h2>
+        <p>Información general de áreas que pueden formar parte de un centro de salud. Confirma directamente cuáles están disponibles en esta unidad.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon dental">🦷</div><h3>Odontología</h3><p>Área de atención y cuidado dental.</p></article>
+        <article class="service-card"><div class="service-icon">🩺</div><h3>Consultorio médico 1</h3><p>Espacio para consulta médica general.</p></article>
+        <article class="service-card"><div class="service-icon">👨‍⚕️</div><h3>Consultorio médico 2</h3><p>Espacio de atención médica.</p></article>
+        <article class="service-card"><div class="service-icon">💉</div><h3>Vacunación</h3><p>Consulta disponibilidad de vacunas.</p></article>
+        <article class="service-card"><div class="service-icon">👩‍⚕️</div><h3>Enfermería</h3><p>Orientación y cuidados de enfermería.</p></article>
+        <article class="service-card"><div class="service-icon">🩹</div><h3>Curaciones</h3><p>Pregunta en la unidad por este servicio.</p></article>
+      </div>
+      <p class="info-note">Nota: esta sección es orientativa; los servicios específicos, disponibilidad y requisitos deben verificarse con el centro de salud.</p>
+    </section>
+
+    <section class="info-panels">
+      <article class="info-panel" id="horarios">
+        <div class="panel-title"><span class="panel-icon">◷</span><h2>Horario de atención</h2></div>
+        <div class="hours-row"><span>🗓️ Lunes a viernes</span><strong>8:00 a.m. – 8:00 p.m.</strong></div>
+        <div class="hours-row closed"><span>Sábado</span><strong>Cerrado</strong></div>
+        <div class="hours-row closed"><span>Domingo</span><strong>Cerrado</strong></div>
+        <p class="small-note">Horario tomado de la información proporcionada; puede cambiar en días festivos.</p>
+      </article>
+      <article class="info-panel location-panel" id="ubicacion">
+        <div class="panel-title"><span class="panel-icon">⌖</span><h2>¿Cómo llegar?</h2></div>
+        <p class="address">📍 Calle Hacienda Mimihuapan 1502,<br>Real de Haciendas, Aguascalientes, Ags., México.</p>
+        <a class="outline-btn" target="_blank" rel="noopener noreferrer"
+           href="https://www.google.com/maps/search/?api=1&query=Centro+de+Salud+Haciendas+de+Aguascalientes">Ver ubicación en Google Maps ↗</a>
+      </article>
+    </section>
+
+    <section class="section gallery" id="galeria">
+      <div class="section-heading">
+        <span class="eyebrow">CONÓCENOS</span>
+        <h2>Galería</h2>
+        <p>Una imagen de la fachada para identificar el centro de salud.</p>
+      </div>
+      <figure class="gallery-photo">
+        <img src="assets/fachada-centro.jpg" alt="Vista exterior del Centro de Salud Haciendas">
+        <figcaption>Centro de Salud Haciendas de Aguascalientes</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand"><span class="brand-mark">✚</span><strong>Centro de Salud Haciendas</strong></div>
+    <p>Información general para la comunidad · Aguascalientes, México</p>
+    <p class="footer-slogan">Cuidamos de ti, siempre. ♡</p>
+    <small>Esta página es un proyecto informativo independiente y no representa un sitio oficial del ISSEA.</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
